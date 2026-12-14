@@ -1,6 +1,6 @@
 # Hola, soy Álvaro 👋
 
-Desarrollador autodidacta de Vigo (España). Construyo landing pages y calculadoras web para pequeños negocios, y estoy aprendiendo programación e IA en público.
+Desarrollador autodidacta. Construyo landing pages y calculadoras web para pequeños negocios, y estoy aprendiendo programación e IA en público.
 
 ## Ahora mismo
 - Aprendiendo JavaScript con un ejercicio al día → [aprendiendo-js](https://github.com/M4k0y/aprendiendo-js)
@@ -11,4 +11,4 @@ Desarrollador autodidacta de Vigo (España). Construyo landing pages y calculado
 Desarrollo web · IA aplicada · Linux · producción musical y vídeo
 
 ## Contacto
-Fiverr: alvaroguevara3 · m4k0yzzz@gmail.com
+Fiverr: alvaroguevara3

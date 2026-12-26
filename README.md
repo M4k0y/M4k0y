@@ -9,10 +9,12 @@ I'm in Madrid, **available now** for my first professional role in AI agents, au
 
 | Project | What it is |
 |---|---|
+| **[Support Desk](https://github.com/M4k0y/support-desk)** | Drafts support replies from a company's documents, with citations, and waits for a person to approve. FastAPI and n8n. [Demo](https://m4k0y.github.io/apps/support/). |
 | **[Portero](https://github.com/M4k0y/portero)** | A guard for AI agents. Before Claude Code acts, it answers allow, ask or deny, and logs it. |
 | **[Makoy](https://github.com/M4k0y/makoy-app)** | A local web app that brings my music, files, projects and AI tools together. Python (FastAPI) and JavaScript. Interface in Spanish. |
 | **[enlaces-rotos](https://github.com/M4k0y/enlaces-rotos)** | A broken-link checker: command line tool and GitHub Action, with no dependencies. |
-| **[Dev Hub](https://github.com/M4k0y/devhub)** | The app I use to learn, in one HTML file. [Live demo](https://m4k0y.github.io/devhub/), in Spanish. |
+
+Also: [Dev Hub](https://github.com/M4k0y/devhub), the app I use to learn ([live demo](https://m4k0y.github.io/devhub/), in Spanish).
 
 Smaller command line tools: [comparador-skills](https://github.com/M4k0y/comparador-skills), [plantilla-landing](https://github.com/M4k0y/plantilla-landing), [vault-resumen](https://github.com/M4k0y/vault-resumen), [licencia-check](https://github.com/M4k0y/licencia-check).
 
